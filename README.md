@@ -89,7 +89,6 @@ Colaborador del repositorio oficial de [Strapi](https://github.com/strapi/strapi
 ---
 
 [![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=dagadevelop)](https://git.io/streak-stats)
-[![Daniel's GitHub stats](https://github-stats-extended.vercel.app/api?username=dagadevelop)](https://github.com/stats-organization/github-stats-extended)
 
 ⭐ *Always learning, building and contributing to the developer community.*
 
